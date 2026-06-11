@@ -23,6 +23,6 @@ Real-time currency conversion application.
 
 ## Contact
 
-LinkedIn: https://linkedin.com/in/your-linkedin
+LinkedIn: www.linkedin.com/in/rajesh-a-
 
 GitHub: https://github.com/rajeshxdev
